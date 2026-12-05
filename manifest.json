@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "mode": "offline",
+  "model": null,
+  "snapshot_date": "2026-12-04",
+  "states": [
+    "Andhra Pradesh",
+    "Telangana",
+    "Tamil Nadu",
+    "Kerala",
+    "Karnataka"
+  ],
+  "assessment_count": 15,
+  "files": {
+    "report.json": "3054a844d6cce3453c9187ac3ca2378a684f2fd6bd830fc07efd51e66167f384",
+    "assessments.csv": "87ef9c10f266d61279cb48a22546268cd1b47a722b64a01ec831e136a4f2ae00"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "model": "gemini-3.6-flash",
+  "evidence_sha256": "8b96dbfc4132c4a58c4353950bba2f171c2d5a00c8b985bf9138bbae32598ea8",
+  "report": {
+    "state": "Andhra Pradesh",
+    "business_regions": [
+      "Vijayawada - retail, textile and grocery trade; rail and road hub",
+      "Guntur - agri-commodity trading (chilli, cotton, rice) and retail",
+      "Visakhapatnam - port city, retail, tourism and transport",
+      "Rajahmundry and the Godavari districts - paddy and rice trading belt",
+      "Anakapalli - jaggery market",
+      "Tirupati - pilgrimage tourism and retail"
+    ],
+    "websites": [
+      {
+        "name": "Deccan Chronicle",
+        "url": "https://www.deccanchronicle.com",
+        "information_available": "Regional news on transport, procurement and farm policy",
+        "state": "Andhra Pradesh",
+        "reason_for_selection": "Covers APSRTC arrangements and paddy procurement statements",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "UNI (United News of India)",
+        "url": "https://www.uniindia.com",
+        "information_available": "Wire reports on railways, agriculture ministries and state announcements",
+        "state": "Andhra Pradesh",
+        "reason_for_selection": "Dated official-announcement reports for AP",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "Sakshi Education",
+        "url": "https://education.sakshi.com",
+        "information_available": "Holiday and festival date lists for AP and Telangana",
+        "state": "Andhra Pradesh",
+        "reason_for_selection": "Lists declared Sankranti holidays",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "All India Radio News (newsonair)",
+        "url": "https://www.newsonair.gov.in",
+        "information_available": "Public-broadcaster news on Sabarimala, procurement and festivals",
+        "state": "South India",
+        "reason_for_selection": "Government broadcaster with dated bulletins",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "Agmarknet (Government of India)",
+        "url": "https://agmarknet.gov.in",
+        "information_available": "Daily mandi arrivals and commodity prices",
+        "state": "South India",
+        "reason_for_selection": "Official market-price source for rice, sugarcane products and other commodities",
+        "status": "well-known official site; open it to confirm before relying on it"
+      },
+      {
+        "name": "eNAM (National Agriculture Market)",
+        "url": "https://enam.gov.in",
+        "information_available": "Online mandi trading data and prices",
+        "state": "South India",
+        "reason_for_selection": "Government agri-market platform",
+        "status": "well-known official site; open it to confirm before relying on it"
+      },
+      {
+        "name": "India Meteorological Department",
+        "url": "https://mausam.imd.gov.in",
+        "information_available": "Weather forecasts and warnings",
+        "state": "South India",
+        "reason_for_selection": "Official weather source for harvest and travel planning",
+        "status": "well-known official site; open it to confirm before relying on it"
+      }
+    ],
+    "assessments": [
+      {
+        "state": "Andhra Pradesh",
+        "perspective": "cultural",
+        "topic": "Festival dates",
+        "classification": "Neutral",
+        "rationale": "Official holiday lists published in December 2026 set Bhogi on 14 January, Sankranti on 15 January, and Kanuma on 16 January 2027 in Andhra Pradesh.",
+        "conditional_outlook": "If holiday dates remain unchanged, then festival celebrations will concentrate within the January 14-16 window.",
+        "limitations": [
+          "Data specifies calendar dates without measuring expected public turnout or event participation."
+        ],
+        "opportunities": [
+          "Align festival programming and community events with the official January 14-16 holiday period."
+        ],
+        "risks": [
+          "Schedule changes could affect event timing and turnout."
+        ],
+        "preparation": [
+          "Finalize cultural event schedules matching the declared January 14-16 dates."
+        ],
+        "references": [
+          "AP-C-001"
+        ]
+      },
+      {
+        "state": "Andhra Pradesh",
+        "perspective": "business",
+        "topic": "Inter-state travel",
+        "classification": "Positive",
+        "rationale": "Indian Railways announced 30 special train services for the January 2027 Sankranti festival season, including four routes connecting Telangana and Andhra Pradesh.",
+        "conditional_outlook": "If special train services operate as planned, then inter-state travel capacity during the festival period will increase.",
+        "limitations": [
+          "Evidence measures added train capacity rather than completed ticket sales or retail revenue."
+        ],
+        "opportunities": [
+          "Leverage increased transit volume around key railway stations for retail offerings."
+        ],
+        "risks": [
+          "Transit hub congestion during peak travel dates."
+        ],
+        "preparation": [
+          "Staff local commercial touchpoints to handle peak traveler arrivals starting late December 2026."
+        ],
+        "references": [
+          "AP-B-001"
+        ]
+      },
+      {
+        "state": "Andhra Pradesh",
+        "perspective": "harvesting",
+        "topic": "Paddy procurement",
+        "classification": "Neutral",
+        "rationale": "The state civil supplies minister set a target to procure 37 lakh MT of paddy for the 2026-27 Kharif season starting 1 November 2026, which is a target rather than a measured outcome.",
+        "conditional_outlook": "If procurement operations achieve the 37 lakh MT target, then agricultural liquidity preceding Sankranti will be supported.",
+        "limitations": [
+          "Evidence provides a government target rather than actual procurement figures or harvest metrics."
+        ],
+        "opportunities": [
+          "Plan rural market outreach around active procurement centers."
+        ],
+        "risks": [
+          "Procurement bottlenecks or payment delays could limit immediate rural liquidity."
+        ],
+        "preparation": [
+          "Track procurement progress updates against the 37 lakh MT benchmark."
+        ],
+        "references": [
+          "AP-H-001"
+        ]
+      }
+    ]
+  }
+}

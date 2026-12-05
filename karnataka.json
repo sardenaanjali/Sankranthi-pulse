@@ -1,0 +1,132 @@
+{
+  "model": "gemini-3.6-flash",
+  "evidence_sha256": "dc5f83ac242c585bf273598c055d5163db80bd80aed352dd35efefaa10330211",
+  "report": {
+    "state": "Karnataka",
+    "business_regions": [
+      "Bengaluru - retail, e-commerce and transport hub",
+      "Mysuru - retail and tourism",
+      "Belagavi and Bagalkot - sugarcane and sugar-mill belt",
+      "Mandya - sugarcane and jaggery",
+      "Hubballi-Dharwad - north Karnataka trading hub",
+      "Vijayapura - sugarcane-growing district"
+    ],
+    "websites": [
+      {
+        "name": "Deccan Herald",
+        "url": "https://www.deccanherald.com",
+        "information_available": "Karnataka news on sugarcane prices, festivals and markets",
+        "state": "Karnataka",
+        "reason_for_selection": "Dated coverage of the 2026 cane-price dispute",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "ChiniMandi",
+        "url": "https://www.chinimandi.com",
+        "information_available": "Sugar, sugarcane and jaggery industry news",
+        "state": "Karnataka",
+        "reason_for_selection": "Specialist sugar-industry coverage for Karnataka and Tamil Nadu",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "La Via Campesina",
+        "url": "https://viacampesina.org",
+        "information_available": "Farmer-movement reports",
+        "state": "Karnataka",
+        "reason_for_selection": "Reports on farmer protests; advocacy source, read with care",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "All India Radio News (newsonair)",
+        "url": "https://www.newsonair.gov.in",
+        "information_available": "Public-broadcaster news on Sabarimala, procurement and festivals",
+        "state": "South India",
+        "reason_for_selection": "Government broadcaster with dated bulletins",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "Agmarknet (Government of India)",
+        "url": "https://agmarknet.gov.in",
+        "information_available": "Daily mandi arrivals and commodity prices",
+        "state": "South India",
+        "reason_for_selection": "Official market-price source for rice, sugarcane products and other commodities",
+        "status": "well-known official site; open it to confirm before relying on it"
+      },
+      {
+        "name": "eNAM (National Agriculture Market)",
+        "url": "https://enam.gov.in",
+        "information_available": "Online mandi trading data and prices",
+        "state": "South India",
+        "reason_for_selection": "Government agri-market platform",
+        "status": "well-known official site; open it to confirm before relying on it"
+      },
+      {
+        "name": "India Meteorological Department",
+        "url": "https://mausam.imd.gov.in",
+        "information_available": "Weather forecasts and warnings",
+        "state": "South India",
+        "reason_for_selection": "Official weather source for harvest and travel planning",
+        "status": "well-known official site; open it to confirm before relying on it"
+      }
+    ],
+    "assessments": [
+      {
+        "state": "Karnataka",
+        "perspective": "cultural",
+        "topic": "Cultural Celebrations and Traditions",
+        "classification": "Insufficient Data",
+        "rationale": "No current evidence records were provided for the cultural perspective in Karnataka.",
+        "conditional_outlook": "If cultural participation and tradition data are reported, then community event readiness can be assessed.",
+        "limitations": [
+          "No evidence records available for the cultural perspective in Karnataka."
+        ],
+        "opportunities": [],
+        "risks": [],
+        "preparation": [],
+        "references": []
+      },
+      {
+        "state": "Karnataka",
+        "perspective": "business",
+        "topic": "Festival Retail and Business Operations",
+        "classification": "Insufficient Data",
+        "rationale": "No current evidence records were provided for the business perspective in Karnataka.",
+        "conditional_outlook": "If festival market trading and retail demand data are recorded, then business procurement strategies can be aligned.",
+        "limitations": [
+          "No evidence records available for the business perspective in Karnataka."
+        ],
+        "opportunities": [],
+        "risks": [],
+        "preparation": [],
+        "references": []
+      },
+      {
+        "state": "Karnataka",
+        "perspective": "harvesting",
+        "topic": "Sugarcane Harvesting and Price Disputes",
+        "classification": "Mixed",
+        "rationale": "Sugarcane farmers conducted agitations and highway blockades demanding higher prices, while Belagavi mills agreed to profit-sharing deals leading to temporary protest withdrawals.",
+        "conditional_outlook": "If profit-sharing agreements are maintained and statewide pricing terms are finalized, then sugarcane harvesting and crushing operations will stabilize.",
+        "limitations": [
+          "Evidence is restricted to sugarcane price disputes and Belagavi settlements without coverage of other regional crops."
+        ],
+        "opportunities": [
+          "Establishment of formal profit-sharing mechanisms between sugar mills and farmers."
+        ],
+        "risks": [
+          "Potential resumption of statewide protests and crushing disruptions if mill commitments are unfulfilled."
+        ],
+        "preparation": [
+          "Monitor mill compliance with agreed profit-sharing terms.",
+          "Establish structured dialogue between state authorities, mill owners, and farmer representatives to resolve price disputes."
+        ],
+        "references": [
+          "KA-H-001",
+          "KA-H-002",
+          "KA-H-003",
+          "KA-H-004"
+        ]
+      }
+    ]
+  }
+}

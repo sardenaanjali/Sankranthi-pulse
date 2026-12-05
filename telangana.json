@@ -1,0 +1,151 @@
+{
+  "model": "gemini-3.6-flash",
+  "evidence_sha256": "130280a3ef9dc6635b55cf20b1007a8cd67f1eba88866947cee3b7404877b7c6",
+  "report": {
+    "state": "Telangana",
+    "business_regions": [
+      "Hyderabad - retail, textiles, e-commerce, kite and sweet festival tourism",
+      "Warangal - agricultural market and textile trading",
+      "Nizamabad - paddy, turmeric and rice-mill trade",
+      "Karimnagar and Jagtial - paddy and rice-mill belt",
+      "Khammam - paddy, chilli and cotton markets",
+      "Nalgonda and Sangareddy - paddy procurement and milling"
+    ],
+    "websites": [
+      {
+        "name": "Telangana Today",
+        "url": "https://telanganatoday.com",
+        "information_available": "Regional news on procurement, markets and festival events",
+        "state": "Telangana",
+        "reason_for_selection": "Detailed, dated coverage of paddy procurement and Hyderabad festival events",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "Department of Tourism, Government of Telangana",
+        "url": "https://tourism.telangana.gov.in",
+        "information_available": "Official festival and tender notices (kite festival)",
+        "state": "Telangana",
+        "reason_for_selection": "Primary source for state-run festival events",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "The Hans India",
+        "url": "https://www.thehansindia.com",
+        "information_available": "Regional news and railway/transport announcements",
+        "state": "Telangana",
+        "reason_for_selection": "Covers both Telugu states; dated reports on procurement and transport",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "All India Radio News (newsonair)",
+        "url": "https://www.newsonair.gov.in",
+        "information_available": "Public-broadcaster news on Sabarimala, procurement and festivals",
+        "state": "South India",
+        "reason_for_selection": "Government broadcaster with dated bulletins",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "Agmarknet (Government of India)",
+        "url": "https://agmarknet.gov.in",
+        "information_available": "Daily mandi arrivals and commodity prices",
+        "state": "South India",
+        "reason_for_selection": "Official market-price source for rice, sugarcane products and other commodities",
+        "status": "well-known official site; open it to confirm before relying on it"
+      },
+      {
+        "name": "eNAM (National Agriculture Market)",
+        "url": "https://enam.gov.in",
+        "information_available": "Online mandi trading data and prices",
+        "state": "South India",
+        "reason_for_selection": "Government agri-market platform",
+        "status": "well-known official site; open it to confirm before relying on it"
+      },
+      {
+        "name": "India Meteorological Department",
+        "url": "https://mausam.imd.gov.in",
+        "information_available": "Weather forecasts and warnings",
+        "state": "South India",
+        "reason_for_selection": "Official weather source for harvest and travel planning",
+        "status": "well-known official site; open it to confirm before relying on it"
+      }
+    ],
+    "assessments": [
+      {
+        "state": "Telangana",
+        "perspective": "cultural",
+        "topic": "Festival Celebrations and Public Holidays",
+        "classification": "Positive",
+        "rationale": "Telangana Tourism initiated agency selection for the International Kite & Sweet Festival in Secunderabad from 13 to 15 January 2027, alongside official holiday announcements for Bhogi, Sankranti, and Kanuma.",
+        "conditional_outlook": "If event procurement and venue arrangements are completed on schedule, then cultural tourism and public participation during Sankranti 2027 are expected to be supported.",
+        "limitations": [
+          "Evidence is restricted to government tender notices and school holiday lists without attendee data."
+        ],
+        "opportunities": [
+          "Promote domestic and international tourism through the three-day Kite & Sweet Festival at Parade Ground."
+        ],
+        "risks": [
+          "Operational delays in event execution could impact visitor experiences."
+        ],
+        "preparation": [
+          "Finalize tender allocation and vendor contracts for the kite festival early.",
+          "Coordinate crowd management and site infrastructure at Parade Ground."
+        ],
+        "references": [
+          "TG-C-001",
+          "TG-C-002"
+        ]
+      },
+      {
+        "state": "Telangana",
+        "perspective": "business",
+        "topic": "Transport Capacity and Inter-State Travel",
+        "classification": "Positive",
+        "rationale": "South Central Railway announced special train services operating from Secunderabad, Hyderabad, and Cherlapalli to Andhra Pradesh starting 23 December for Sankranti travel.",
+        "conditional_outlook": "If transit operators successfully execute planned special train schedules, then heavy inter-state passenger movement from Hyderabad is expected to be accommodated.",
+        "limitations": [
+          "Evidence relies on advance train schedule announcements without current ticketing or passenger volume data."
+        ],
+        "opportunities": [
+          "Capture peak seasonal travel demand between Telangana and Andhra Pradesh."
+        ],
+        "risks": [
+          "Severe traffic congestion on major highway corridors such as Hyderabad-Vijayawada based on historical rush patterns."
+        ],
+        "preparation": [
+          "Deploy supplementary rail and bus services ahead of peak departure dates.",
+          "Coordinate traffic control along key inter-state highway routes."
+        ],
+        "references": [
+          "TG-B-001"
+        ]
+      },
+      {
+        "state": "Telangana",
+        "perspective": "harvesting",
+        "topic": "Paddy Procurement Delays and Grain Storage Distress",
+        "classification": "Negative",
+        "rationale": "Operational delays at government paddy procurement centers in districts like Bhongir, Alair, Sangareddy, and Jagtial resulted in price depression by private traders, unseasonal rain damage to open grain stocks, and farmer road blockades.",
+        "conditional_outlook": "If government agencies expedite center operations and lorry transport, then distress sales and further crop deterioration from unseasonal weather can be reduced.",
+        "limitations": [
+          "Reports focus on specific district procurement centers and do not provide statewide quantitative volume metrics."
+        ],
+        "opportunities": [
+          "Improve transport logistics and accelerate official purchasing to stabilize paddy prices."
+        ],
+        "risks": [
+          "Continued rainfall exposing uncovered paddy stocks and forcing farmers into low-value private sales."
+        ],
+        "preparation": [
+          "Increase lorry allocation for swift movement of paddy from centers to mills.",
+          "Operationalize inactive procurement centers immediately to prevent price manipulation by private buyers."
+        ],
+        "references": [
+          "TG-H-001",
+          "TG-H-002",
+          "TG-H-003",
+          "TG-H-004"
+        ]
+      }
+    ]
+  }
+}

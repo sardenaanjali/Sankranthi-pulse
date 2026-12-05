@@ -1,0 +1,113 @@
+{
+  "model": "gemini-3.6-flash",
+  "evidence_sha256": "55a83e630222fc98d9931d35347f23fee7636a1f6a343219c8af5807af0a661d",
+  "report": {
+    "state": "Tamil Nadu",
+    "business_regions": [
+      "Chennai - retail, e-commerce and festival transport hub",
+      "Coimbatore - textiles and retail",
+      "Tiruppur - garments and hosiery",
+      "Madurai - retail, textiles and temple tourism",
+      "Thanjavur and the Cauvery Delta - paddy and sugarcane",
+      "Dharmapuri and Salem - red sugarcane and jaggery trade for Pongal",
+      "Erode - textiles and turmeric trade"
+    ],
+    "websites": [
+      {
+        "name": "The Statesman",
+        "url": "https://www.thestatesman.com",
+        "information_available": "National news including Tamil Nadu festival welfare schemes",
+        "state": "Tamil Nadu",
+        "reason_for_selection": "Reported the Pongal gift hamper and cash scheme",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "Tamil Nadu Tourism",
+        "url": "https://www.tamilnadutourism.tn.gov.in",
+        "information_available": "Official tourism information",
+        "state": "Tamil Nadu",
+        "reason_for_selection": "Official state tourism body",
+        "status": "well-known official site; open it to confirm before relying on it"
+      },
+      {
+        "name": "All India Radio News (newsonair)",
+        "url": "https://www.newsonair.gov.in",
+        "information_available": "Public-broadcaster news on Sabarimala, procurement and festivals",
+        "state": "South India",
+        "reason_for_selection": "Government broadcaster with dated bulletins",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "Agmarknet (Government of India)",
+        "url": "https://agmarknet.gov.in",
+        "information_available": "Daily mandi arrivals and commodity prices",
+        "state": "South India",
+        "reason_for_selection": "Official market-price source for rice, sugarcane products and other commodities",
+        "status": "well-known official site; open it to confirm before relying on it"
+      },
+      {
+        "name": "eNAM (National Agriculture Market)",
+        "url": "https://enam.gov.in",
+        "information_available": "Online mandi trading data and prices",
+        "state": "South India",
+        "reason_for_selection": "Government agri-market platform",
+        "status": "well-known official site; open it to confirm before relying on it"
+      },
+      {
+        "name": "India Meteorological Department",
+        "url": "https://mausam.imd.gov.in",
+        "information_available": "Weather forecasts and warnings",
+        "state": "South India",
+        "reason_for_selection": "Official weather source for harvest and travel planning",
+        "status": "well-known official site; open it to confirm before relying on it"
+      }
+    ],
+    "assessments": [
+      {
+        "state": "Tamil Nadu",
+        "perspective": "cultural",
+        "topic": "Cultural traditions and festival observances",
+        "classification": "Insufficient Data",
+        "rationale": "No evidence records were provided for the cultural perspective in Tamil Nadu.",
+        "conditional_outlook": "If cultural event records are provided, then community participation strategies can be structured.",
+        "limitations": [
+          "No evidence records available for the cultural perspective."
+        ],
+        "opportunities": [],
+        "risks": [],
+        "preparation": [],
+        "references": []
+      },
+      {
+        "state": "Tamil Nadu",
+        "perspective": "business",
+        "topic": "Gift hampers and cash support",
+        "classification": "Insufficient Data",
+        "rationale": "Only historical evidence (TN-B-001) exists for business welfare schemes; no current data is available.",
+        "conditional_outlook": "If government welfare schemes and gift hamper details are confirmed for the current season, then retail stock preparation can begin.",
+        "limitations": [
+          "Evidence is restricted to historical record TN-B-001."
+        ],
+        "opportunities": [],
+        "risks": [],
+        "preparation": [],
+        "references": []
+      },
+      {
+        "state": "Tamil Nadu",
+        "perspective": "harvesting",
+        "topic": "Sugarcane procurement price and harvest",
+        "classification": "Insufficient Data",
+        "rationale": "Only historical records (TN-H-001 and TN-H-002) covering previous season sugarcane harvest and procurement exist; no current observations are present.",
+        "conditional_outlook": "If current harvesting yield reports and cooperative procurement prices are published, then procurement operations can be aligned.",
+        "limitations": [
+          "Evidence is limited to historical records TN-H-001 and TN-H-002."
+        ],
+        "opportunities": [],
+        "risks": [],
+        "preparation": [],
+        "references": []
+      }
+    ]
+  }
+}

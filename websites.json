@@ -1,0 +1,138 @@
+[
+  {
+    "name": "Telangana Today",
+    "url": "https://telanganatoday.com",
+    "information_available": "Regional news on procurement, markets and festival events",
+    "state": "Telangana",
+    "reason_for_selection": "Detailed, dated coverage of paddy procurement and Hyderabad festival events",
+    "status": "seen in preparer's research on 2026-12-05"
+  },
+  {
+    "name": "Department of Tourism, Government of Telangana",
+    "url": "https://tourism.telangana.gov.in",
+    "information_available": "Official festival and tender notices (kite festival)",
+    "state": "Telangana",
+    "reason_for_selection": "Primary source for state-run festival events",
+    "status": "seen in preparer's research on 2026-12-05"
+  },
+  {
+    "name": "The Hans India",
+    "url": "https://www.thehansindia.com",
+    "information_available": "Regional news and railway/transport announcements",
+    "state": "Telangana",
+    "reason_for_selection": "Covers both Telugu states; dated reports on procurement and transport",
+    "status": "seen in preparer's research on 2026-12-05"
+  },
+  {
+    "name": "Deccan Chronicle",
+    "url": "https://www.deccanchronicle.com",
+    "information_available": "Regional news on transport, procurement and farm policy",
+    "state": "Andhra Pradesh",
+    "reason_for_selection": "Covers APSRTC arrangements and paddy procurement statements",
+    "status": "seen in preparer's research on 2026-12-05"
+  },
+  {
+    "name": "UNI (United News of India)",
+    "url": "https://www.uniindia.com",
+    "information_available": "Wire reports on railways, agriculture ministries and state announcements",
+    "state": "Andhra Pradesh",
+    "reason_for_selection": "Dated official-announcement reports for AP",
+    "status": "seen in preparer's research on 2026-12-05"
+  },
+  {
+    "name": "Sakshi Education",
+    "url": "https://education.sakshi.com",
+    "information_available": "Holiday and festival date lists for AP and Telangana",
+    "state": "Andhra Pradesh",
+    "reason_for_selection": "Lists declared Sankranti holidays",
+    "status": "seen in preparer's research on 2026-12-05"
+  },
+  {
+    "name": "Deccan Herald",
+    "url": "https://www.deccanherald.com",
+    "information_available": "Karnataka news on sugarcane prices, festivals and markets",
+    "state": "Karnataka",
+    "reason_for_selection": "Dated coverage of the 2026 cane-price dispute",
+    "status": "seen in preparer's research on 2026-12-05"
+  },
+  {
+    "name": "ChiniMandi",
+    "url": "https://www.chinimandi.com",
+    "information_available": "Sugar, sugarcane and jaggery industry news",
+    "state": "Karnataka",
+    "reason_for_selection": "Specialist sugar-industry coverage for Karnataka and Tamil Nadu",
+    "status": "seen in preparer's research on 2026-12-05"
+  },
+  {
+    "name": "La Via Campesina",
+    "url": "https://viacampesina.org",
+    "information_available": "Farmer-movement reports",
+    "state": "Karnataka",
+    "reason_for_selection": "Reports on farmer protests; advocacy source, read with care",
+    "status": "seen in preparer's research on 2026-12-05"
+  },
+  {
+    "name": "The Statesman",
+    "url": "https://www.thestatesman.com",
+    "information_available": "National news including Tamil Nadu festival welfare schemes",
+    "state": "Tamil Nadu",
+    "reason_for_selection": "Reported the Pongal gift hamper and cash scheme",
+    "status": "seen in preparer's research on 2026-12-05"
+  },
+  {
+    "name": "Tamil Nadu Tourism",
+    "url": "https://www.tamilnadutourism.tn.gov.in",
+    "information_available": "Official tourism information",
+    "state": "Tamil Nadu",
+    "reason_for_selection": "Official state tourism body",
+    "status": "well-known official site; open it to confirm before relying on it"
+  },
+  {
+    "name": "All India Radio News (newsonair)",
+    "url": "https://www.newsonair.gov.in",
+    "information_available": "Public-broadcaster news on Sabarimala, procurement and festivals",
+    "state": "South India",
+    "reason_for_selection": "Government broadcaster with dated bulletins",
+    "status": "seen in preparer's research on 2026-12-05"
+  },
+  {
+    "name": "Kerala Tourism",
+    "url": "https://www.keralatourism.org",
+    "information_available": "Official tourism information and event listings",
+    "state": "Kerala",
+    "reason_for_selection": "Official state tourism body",
+    "status": "well-known official site; open it to confirm before relying on it"
+  },
+  {
+    "name": "Sabarimala online queue portal (Travancore Devaswom Board)",
+    "url": "https://sabarimalaonline.org",
+    "information_available": "Virtual queue booking and pilgrim rules",
+    "state": "Kerala",
+    "reason_for_selection": "Official booking portal named in 2026-27 coverage",
+    "status": "seen in preparer's research on 2026-12-05"
+  },
+  {
+    "name": "Agmarknet (Government of India)",
+    "url": "https://agmarknet.gov.in",
+    "information_available": "Daily mandi arrivals and commodity prices",
+    "state": "South India",
+    "reason_for_selection": "Official market-price source for rice, sugarcane products and other commodities",
+    "status": "well-known official site; open it to confirm before relying on it"
+  },
+  {
+    "name": "eNAM (National Agriculture Market)",
+    "url": "https://enam.gov.in",
+    "information_available": "Online mandi trading data and prices",
+    "state": "South India",
+    "reason_for_selection": "Government agri-market platform",
+    "status": "well-known official site; open it to confirm before relying on it"
+  },
+  {
+    "name": "India Meteorological Department",
+    "url": "https://mausam.imd.gov.in",
+    "information_available": "Weather forecasts and warnings",
+    "state": "South India",
+    "reason_for_selection": "Official weather source for harvest and travel planning",
+    "status": "well-known official site; open it to confirm before relying on it"
+  }
+]

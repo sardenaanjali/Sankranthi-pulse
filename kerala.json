@@ -1,0 +1,131 @@
+{
+  "model": "gemini-3.6-flash",
+  "evidence_sha256": "da0315d8e9706306fc2d7fcb5c52f56c01e54c3e8baaa60af0c5b1d0efb9ae2e",
+  "report": {
+    "state": "Kerala",
+    "business_regions": [
+      "Kochi - retail, port trade and tourism",
+      "Thiruvananthapuram - retail, services and tourism",
+      "Kozhikode - retail, textiles and spice trade",
+      "Thrissur - retail, gold and textiles",
+      "Palakkad and Kuttanad - paddy-growing areas",
+      "Pathanamthitta (Sabarimala and Pamba) - pilgrimage services and transport"
+    ],
+    "websites": [
+      {
+        "name": "All India Radio News (newsonair)",
+        "url": "https://www.newsonair.gov.in",
+        "information_available": "Public-broadcaster news on Sabarimala, procurement and festivals",
+        "state": "South India",
+        "reason_for_selection": "Government broadcaster with dated bulletins",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "Kerala Tourism",
+        "url": "https://www.keralatourism.org",
+        "information_available": "Official tourism information and event listings",
+        "state": "Kerala",
+        "reason_for_selection": "Official state tourism body",
+        "status": "well-known official site; open it to confirm before relying on it"
+      },
+      {
+        "name": "Sabarimala online queue portal (Travancore Devaswom Board)",
+        "url": "https://sabarimalaonline.org",
+        "information_available": "Virtual queue booking and pilgrim rules",
+        "state": "Kerala",
+        "reason_for_selection": "Official booking portal named in 2026-27 coverage",
+        "status": "seen in preparer's research on 2026-12-05"
+      },
+      {
+        "name": "Agmarknet (Government of India)",
+        "url": "https://agmarknet.gov.in",
+        "information_available": "Daily mandi arrivals and commodity prices",
+        "state": "South India",
+        "reason_for_selection": "Official market-price source for rice, sugarcane products and other commodities",
+        "status": "well-known official site; open it to confirm before relying on it"
+      },
+      {
+        "name": "eNAM (National Agriculture Market)",
+        "url": "https://enam.gov.in",
+        "information_available": "Online mandi trading data and prices",
+        "state": "South India",
+        "reason_for_selection": "Government agri-market platform",
+        "status": "well-known official site; open it to confirm before relying on it"
+      },
+      {
+        "name": "India Meteorological Department",
+        "url": "https://mausam.imd.gov.in",
+        "information_available": "Weather forecasts and warnings",
+        "state": "South India",
+        "reason_for_selection": "Official weather source for harvest and travel planning",
+        "status": "well-known official site; open it to confirm before relying on it"
+      }
+    ],
+    "assessments": [
+      {
+        "state": "Kerala",
+        "perspective": "cultural",
+        "topic": "Makaravilakku pilgrimage preparations",
+        "classification": "Neutral",
+        "rationale": "Kerala Police implemented security and crowd-management protocols for the Sabarimala pilgrimage season starting November 16, 2026.",
+        "conditional_outlook": "If security and crowd-management arrangements operate as planned, then traditional pilgrimage observances can proceed in an orderly manner.",
+        "limitations": [
+          "Data is focused exclusively on police security deployment at Sabarimala rather than broader festival practices."
+        ],
+        "opportunities": [
+          "Enhance devotee safety through coordinated crowd regulation during peak pilgrimage days."
+        ],
+        "risks": [
+          "Crowd bottlenecks could arise during peak festival dates if management protocols face unexpected surges."
+        ],
+        "preparation": [
+          "Deploy security personnel and monitor crowd control checkpoints continuously throughout the season."
+        ],
+        "references": [
+          "KL-C-001"
+        ]
+      },
+      {
+        "state": "Kerala",
+        "perspective": "business",
+        "topic": "Visitor services and entry management",
+        "classification": "Mixed",
+        "rationale": "Infrastructure for pilgrims expanded with AI cameras, an extra FASTag lane, and shelters for 6,000 devotees, while total daily entry was capped at 80,000 via mandatory booking.",
+        "conditional_outlook": "If pilgrim service infrastructure functions smoothly under the daily 80,000 entry limit, then local service providers can deliver efficient operations with predictable visitor throughput.",
+        "limitations": [
+          "Evidence is restricted to Sabarimala pilgrimage services and entry caps, omitting broader commercial retail data."
+        ],
+        "opportunities": [
+          "Utilize AI monitoring and automated tolling to reduce queue times and improve visitor service throughput."
+        ],
+        "risks": [
+          "Daily entry limits of 80,000 pilgrims cap the maximum addressable customer volume for local businesses."
+        ],
+        "preparation": [
+          "Align service capacity and inventory with the mandatory 80,000 daily booking ceiling."
+        ],
+        "references": [
+          "KL-B-001",
+          "KL-B-002"
+        ]
+      },
+      {
+        "state": "Kerala",
+        "perspective": "harvesting",
+        "topic": "Agricultural harvesting operations",
+        "classification": "Insufficient Data",
+        "rationale": "No evidence records were provided for harvesting activities or agricultural operations in Kerala.",
+        "conditional_outlook": "If agricultural data for Kerala becomes available, then harvesting preparations can be evaluated.",
+        "limitations": [
+          "No harvesting evidence available in the provided dataset for Kerala."
+        ],
+        "opportunities": [],
+        "risks": [],
+        "preparation": [
+          "Establish monitoring for crop harvest reports as data becomes available."
+        ],
+        "references": []
+      }
+    ]
+  }
+}

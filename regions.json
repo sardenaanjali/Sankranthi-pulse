@@ -1,0 +1,43 @@
+{
+  "Andhra Pradesh": [
+    "Vijayawada - retail, textile and grocery trade; rail and road hub",
+    "Guntur - agri-commodity trading (chilli, cotton, rice) and retail",
+    "Visakhapatnam - port city, retail, tourism and transport",
+    "Rajahmundry and the Godavari districts - paddy and rice trading belt",
+    "Anakapalli - jaggery market",
+    "Tirupati - pilgrimage tourism and retail"
+  ],
+  "Telangana": [
+    "Hyderabad - retail, textiles, e-commerce, kite and sweet festival tourism",
+    "Warangal - agricultural market and textile trading",
+    "Nizamabad - paddy, turmeric and rice-mill trade",
+    "Karimnagar and Jagtial - paddy and rice-mill belt",
+    "Khammam - paddy, chilli and cotton markets",
+    "Nalgonda and Sangareddy - paddy procurement and milling"
+  ],
+  "Tamil Nadu": [
+    "Chennai - retail, e-commerce and festival transport hub",
+    "Coimbatore - textiles and retail",
+    "Tiruppur - garments and hosiery",
+    "Madurai - retail, textiles and temple tourism",
+    "Thanjavur and the Cauvery Delta - paddy and sugarcane",
+    "Dharmapuri and Salem - red sugarcane and jaggery trade for Pongal",
+    "Erode - textiles and turmeric trade"
+  ],
+  "Kerala": [
+    "Kochi - retail, port trade and tourism",
+    "Thiruvananthapuram - retail, services and tourism",
+    "Kozhikode - retail, textiles and spice trade",
+    "Thrissur - retail, gold and textiles",
+    "Palakkad and Kuttanad - paddy-growing areas",
+    "Pathanamthitta (Sabarimala and Pamba) - pilgrimage services and transport"
+  ],
+  "Karnataka": [
+    "Bengaluru - retail, e-commerce and transport hub",
+    "Mysuru - retail and tourism",
+    "Belagavi and Bagalkot - sugarcane and sugar-mill belt",
+    "Mandya - sugarcane and jaggery",
+    "Hubballi-Dharwad - north Karnataka trading hub",
+    "Vijayapura - sugarcane-growing district"
+  ]
+}
