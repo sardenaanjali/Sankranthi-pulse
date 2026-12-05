@@ -56,7 +56,7 @@ The project generates:
 ## How to Run the Project
 1. **Clone the repository**
    ```bash
-
+   git clone [https://github.com/sardenaanjali/Sankranthi-pulse.git](https://github.com/sardenaanjali/Sankranthi-pulse.git)
 
 1. **Open the project folder**
    ```bash
